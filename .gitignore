@@ -1,0 +1,18 @@
+# Dependencies & build outputs
+frontend/node_modules/
+frontend/dist/
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets & environment variables
+.env
+.env.*
+
+# Optional: uncomment below if you want a small code-only repo (run sync_data.py after cloning)
+# backend/portraits/
+# backend/portrait_index.npz
+# backend/models/*.onnx

@@ -1,0 +1,10 @@
+fastapi[standard]
+requests
+pillow
+numpy
+scikit-learn
+tensorflow
+opencv-python-headless
+onnxruntime
+rapidocr-onnxruntime
+google-genai
